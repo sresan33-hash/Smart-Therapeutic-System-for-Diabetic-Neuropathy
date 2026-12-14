@@ -86,6 +86,9 @@ The proposed therapeutic effects and system outcomes should therefore be conside
 
 Diabetic Neuropathy, Biomedical Engineering, Neurostimulation, Smart Insoles, Biomedical Sensors, Neural Regeneration, Nanoparticle-Based Therapy, AI in Healthcare, Closed-Loop Systems, Wearable Medical Devices.
 
+## 9. Project Resources
+
+- [Original Project Presentation](Smart%20therapeutic%20system.ppt.pptx)
 ---
 
 *Original academic project: 2025. GitHub documentation published: December 2026.*
