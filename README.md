@@ -88,6 +88,7 @@ Diabetic Neuropathy, Biomedical Engineering, Neurostimulation, Smart Insoles, Bi
 
 ## 9. Project Resources
 
+- [System Architecture](architecture.md)
 - [Original Project Presentation](Smart%20therapeutic%20system.ppt.pptx)
 ---
 
